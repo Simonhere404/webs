@@ -1,0 +1,116 @@
+/* Reset global de estilos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    background-color: #121212;
+    font-family: 'Arial', sans-serif;
+    color: #f1f1f1;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    background-color: #1e1e1e;
+    padding: 50px;
+}
+
+header h1 {
+    font-size: 3.5em;
+    color: #00bcd4;
+}
+
+header p {
+    font-size: 1.3em;
+    color: #bbb;
+    margin-top: 10px;
+}
+
+/* Sección de Especies */
+#especies {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.especie-card {
+    background-color: #1c1c1c;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.especie-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.especie-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 20px;
+}
+
+.card-info h3 {
+    font-size: 1.7em;
+    color: #00bcd4;
+    margin-bottom: 10px;
+}
+
+.card-info p {
+    font-size: 1em;
+    color: #bbb;
+}
+
+/* Tabla Comparativa */
+#tabla-comparativa {
+    background-color: #1e1e1e;
+    padding: 40px;
+    text-align: center;
+}
+
+#tabla-comparativa h2 {
+    font-size: 2.5em;
+    color: #00bcd4;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #444;
+}
+
+th {
+    background-color: #333;
+    color: #00bcd4;
+    font-size: 1.2em;
+}
+
+td {
+    background-color: #222;
+    color: #bbb;
+    font-size: 1em;
+}
+
+tr:hover {
+    background-color: #444;
+}
+
